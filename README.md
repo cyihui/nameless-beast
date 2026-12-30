@@ -1,6 +1,6 @@
 # 山海 · 无名兽
 
-[在线试玩](https://cyihui.github.io/nameless-beast/) · Web 0.9.2 · Godot 4.8 · 请使用支持 WebGL 2 的浏览器
+[在线试玩](https://cyihui.github.io/nameless-beast/) · Web 0.9.3 · Godot 4.8 · 请使用支持 WebGL 2 的浏览器
 
 第一场选九尾狐。跟着金环绕到身后，靠近自动攻击。完成讨伐后回台合成九尾，第一次换件时给异兽起名。再去围猎，收集不同猎场的部位，挑战昆仑九门。
 
